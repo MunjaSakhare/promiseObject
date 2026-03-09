@@ -1,2 +1,2 @@
 # promiseObject
-ppromiseObject
+promiseObject
